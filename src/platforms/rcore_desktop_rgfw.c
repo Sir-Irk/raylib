@@ -25,7 +25,7 @@
 *
 *   LICENSE: zlib/libpng
 *
-*   Copyright (c) 2013-2026 Ramon Santamaria (@raysan5), Colleague Riley and contributors
+*   Copyright (c) 2013-2027 Ramon Santamaria (@raysan5), Colleague Riley and contributors
 *
 *   This software is provided "as-is", without any express or implied warranty. In no event
 *   will the authors be held liable for any damages arising from the use of this software.
@@ -1415,7 +1415,7 @@ void EnableCursor(void)
     SetMousePosition(CORE.Window.screen.width/2, CORE.Window.screen.height/2);
     ShowCursor();
 
-    CORE.Input.Mouse.cursorLocked = true;
+    CORE.Input.Mouse.cursorLocked = false;
 }
 
 // Disable cursor (lock cursor)
